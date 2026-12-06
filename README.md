@@ -10,4 +10,4 @@ Android APK: `npm i -g eas-cli && eas login && eas build:configure && eas build 
 
 
 Deployment
-URL - https://expo.dev/accounts/lavindu_19/projects/weather-app
+URL - https://lavindu-19-weather-app.expo.app/

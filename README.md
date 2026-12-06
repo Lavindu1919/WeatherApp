@@ -2,7 +2,7 @@
 
 ```bash
 npm install
-npx expo install --fix   # aligns package versions with your Expo SDK
+npx expo install --fix
 npx expo start
 ```
 Scan the QR code with Expo Go. Data: Open-Meteo (no API key).
